@@ -21,7 +21,7 @@
       "src": "https://github.com/Saecki/crates.nvim"
     },
     "csvview.nvim": {
-      "rev": "f190de76d2eca0380ddcb2425cd582d740699b55",
+      "rev": "8248a6021b781fc9c98ed26cbca9996449d07fef",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "cyberdream.nvim": {
@@ -58,7 +58,7 @@
       "src": "https://github.com/idr4n/github-monochrome.nvim"
     },
     "gitsigns.nvim": {
-      "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
+      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
@@ -102,7 +102,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
+      "rev": "0c217d265e70fa769ddd4f86d2d147134ed315a4",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "monochrome.nvim": {
@@ -119,7 +119,7 @@
       "version": "3.0.0 - 4.0.0"
     },
     "neogit": {
-      "rev": "3e5ed653d095f2c822cf44a6c471229cfa865c91",
+      "rev": "08e2f8f47de81ec9936633008ae6bbd9327a5fc5",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "neotest": {
@@ -183,7 +183,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -239,7 +239,7 @@
       "src": "https://github.com/akinsho/toggleterm.nvim"
     },
     "undotree": {
-      "rev": "ae312c61558ee41316e992d3bae3afea2a77f62c",
+      "rev": "3fa4a39342f328f08695167c498f08d5fdb9d078",
       "src": "https://github.com/jiaoshijie/undotree"
     },
     "vim-sleuth": {
