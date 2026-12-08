@@ -300,14 +300,6 @@ later(function()
 	end, { desc = "Treesitter incremental selection" })
 end)
 
--- -- Direnv (Tool Management) =================================
--- now(function()
--- 	if vim.fn.has("linux") > 0 then
--- 		add({ "https://github.com/NotAShelf/direnv.nvim" })
--- 		require("direnv").setup({})
--- 	end
--- end)
-
 -- Grug-far (Easier search and replace) ====================
 later(function()
 	add({ "https://github.com/MagicDuck/grug-far.nvim" })
