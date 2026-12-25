@@ -62,7 +62,7 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
-      "rev": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e",
+      "rev": "2ae674a4e8decb5f5eee099d573fa551e8761f6b",
       "src": "https://github.com/MagicDuck/grug-far.nvim"
     },
     "inc-rename.nvim": {
@@ -70,7 +70,7 @@
       "src": "https://github.com/smjonas/inc-rename.nvim"
     },
     "iron.nvim": {
-      "rev": "412bda80063d88f92041322655c35e5c34f341a0",
+      "rev": "a513340f0934c870a33ab6097035c70d0f86484b",
       "src": "https://github.com/Vigemus/iron.nvim"
     },
     "kanagawa-paper.nvim": {
@@ -82,7 +82,7 @@
       "src": "https://github.com/slugbyte/lackluster.nvim"
     },
     "lazydev.nvim": {
-      "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+      "rev": "0583847fc59842925555f133113fe920dbce07c8",
       "src": "https://github.com/folke/lazydev.nvim"
     },
     "limelight.vim": {
@@ -102,7 +102,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7",
+      "rev": "405e0ae1be9bde09a0678be6957ac5abaa37fdde",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "monochrome.nvim": {
@@ -119,7 +119,7 @@
       "version": "3.0.0 - 4.0.0"
     },
     "neogit": {
-      "rev": "d2e984a303db33cf8575201b6a96e29bf757bbcf",
+      "rev": "c8839987084ddcd971f6bee10aeb6de76888c338",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "neotest": {
@@ -175,7 +175,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "69e09c3172550c5c345ebdde6e57e9967733c0d9",
+      "rev": "7a253809d86cb404ca0d9047882fef8f5254350e",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -183,15 +183,15 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "76b73e307f1f1f207780457cbdf94107dabbd01a",
+      "rev": "e5761b293d91875585ff3d96b60fb9d7d778d30a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
-      "rev": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
+      "rev": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
     },
     "oil-git.nvim": {
-      "rev": "8bab14df0b7db7a62fa75c8978d6181daed2f0a2",
+      "rev": "12137dc79da0949fb56638be40a8008e67c8c967",
       "src": "https://github.com/malewicz1337/oil-git.nvim"
     },
     "oil-lsp-diagnostics.nvim": {
@@ -223,7 +223,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "rustaceanvim": {
-      "rev": "cf246298eb02a506a4bdfbce69100b6760b20687",
+      "rev": "ce7e59ad0f7b549cf92560a732e84c7ce7207bfb",
       "src": "https://github.com/mrcjkb/rustaceanvim"
     },
     "tmux.nvim": {
