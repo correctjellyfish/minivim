@@ -17,7 +17,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "crates.nvim": {
-      "rev": "3bd4d3b3f12b9bc63fe9863f10551d168f7109ff",
+      "rev": "dcd196764be634f5f2902ce27f0ad6b306782998",
       "src": "https://github.com/Saecki/crates.nvim"
     },
     "csvview.nvim": {
@@ -25,7 +25,7 @@
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "cyberdream.nvim": {
-      "rev": "70626af44ea8bca570851411f812a3fbda0855cd",
+      "rev": "187409f43c0abbdcdc49729d72183719bc64fd98",
       "src": "https://github.com/scottmckendry/cyberdream.nvim"
     },
     "diffview.nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
-      "rev": "2ae674a4e8decb5f5eee099d573fa551e8761f6b",
+      "rev": "7efd55045b98fb471d625e8aa1f74484ea6551e3",
       "src": "https://github.com/MagicDuck/grug-far.nvim"
     },
     "inc-rename.nvim": {
@@ -70,7 +70,7 @@
       "src": "https://github.com/smjonas/inc-rename.nvim"
     },
     "iron.nvim": {
-      "rev": "a513340f0934c870a33ab6097035c70d0f86484b",
+      "rev": "be7b85e4c587042932f813135becc4e1859c13c3",
       "src": "https://github.com/Vigemus/iron.nvim"
     },
     "kanagawa-paper.nvim": {
@@ -102,7 +102,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
+      "rev": "39468cd51bbab2ac36688294393977d0c6e53ff2",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "monochrome.nvim": {
@@ -119,7 +119,7 @@
       "version": "3.0.0 - 4.0.0"
     },
     "neogit": {
-      "rev": "cb3e8f74556f816341d5f4525aad596d228d52bd",
+      "rev": "1f2c554eef4b98d0df4cd39ddd877086eb1e4920",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "neotest": {
@@ -131,7 +131,7 @@
       "src": "https://github.com/orjangj/neotest-ctest"
     },
     "neotest-golang": {
-      "rev": "328186b65409afc85412295e7583537d75003ece",
+      "rev": "b744ce2f4a16a76c111d2d7d007889de7dc97cb5",
       "src": "https://github.com/fredrikaverpil/neotest-golang"
     },
     "neotest-python": {
@@ -175,7 +175,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
+      "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -183,7 +183,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "799ee3486d9d11f809252d3674a621964c91d9c1",
+      "rev": "5cc7f4c105f890c010edd75d70537d2062517b7e",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -223,7 +223,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "rustaceanvim": {
-      "rev": "ea485c53b283c83cc9c121480c8118aaef047aec",
+      "rev": "87801409845ef176e131896b551c4245ea6b64d4",
       "src": "https://github.com/mrcjkb/rustaceanvim"
     },
     "tmux.nvim": {
