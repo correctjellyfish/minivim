@@ -17,7 +17,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "crates.nvim": {
-      "rev": "dcd196764be634f5f2902ce27f0ad6b306782998",
+      "rev": "614334478998b4c3c098405af84dfa3989e5b983",
       "src": "https://github.com/Saecki/crates.nvim"
     },
     "csvview.nvim": {
@@ -74,7 +74,7 @@
       "src": "https://github.com/Vigemus/iron.nvim"
     },
     "kanagawa-paper.nvim": {
-      "rev": "d6ba194faba511c9b112a13c79b5e123dcb5dd41",
+      "rev": "c9ebfe2a408a9299a237dbaeeb7ca71d5ec91045",
       "src": "https://github.com/thesimonho/kanagawa-paper.nvim"
     },
     "lackluster.nvim": {
@@ -102,7 +102,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "39468cd51bbab2ac36688294393977d0c6e53ff2",
+      "rev": "c2aa48557b5ee2feed264bfdaef22e6aa3f38055",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "monochrome.nvim": {
@@ -131,7 +131,7 @@
       "src": "https://github.com/orjangj/neotest-ctest"
     },
     "neotest-golang": {
-      "rev": "b744ce2f4a16a76c111d2d7d007889de7dc97cb5",
+      "rev": "6862ff6b708e9b7aa8f2bcc48f48b9170d85ef63",
       "src": "https://github.com/fredrikaverpil/neotest-golang"
     },
     "neotest-python": {
@@ -175,7 +175,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
+      "rev": "82a7c21e36349252857e12188f991c0316d1fa9e",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -183,7 +183,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "5cc7f4c105f890c010edd75d70537d2062517b7e",
+      "rev": "3ca18ed2ea06d79102f9996e06551a5af2ec1814",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -223,7 +223,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "rustaceanvim": {
-      "rev": "87801409845ef176e131896b551c4245ea6b64d4",
+      "rev": "81562b89912eba5368b0ae87f5e0df011ddc7429",
       "src": "https://github.com/mrcjkb/rustaceanvim"
     },
     "tmux.nvim": {
